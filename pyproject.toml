@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "locatorlib"
+version = "0.1.0"
+description = "Locator-only full-text search over isolated local libraries (SQLite FTS5 trigram, CJK + English)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+  "opencc-python-reimplemented>=0.1.7",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2,<2", "pydantic>=2"]
+vector = ["mlx-embeddings>=0.1.0", "sqlite-vec>=0.1.6", "huggingface_hub>=0.20"]
+translate = ["mlx-vlm>=0.1", "huggingface_hub>=0.20"]
+test = ["pytest>=7"]
+
+[project.scripts]
+loclib = "locatorlib.engine:run"
+loclib-mcp = "locatorlib.mcp_server:main"
+
+[tool.setuptools]
+packages = ["locatorlib"]

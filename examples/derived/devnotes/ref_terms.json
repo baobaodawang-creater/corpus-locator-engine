@@ -1,0 +1,25 @@
+{
+  "scope_note": "Example reference table: each entry points back into the devnotes index.",
+  "items": [
+    {
+      "name": "trigram",
+      "aliases": ["三元组"],
+      "category": "search",
+      "rule": "Queries of three or more characters use the FTS5 trigram index.",
+      "entries": [
+        {"chunk_id": "guide_00001", "page_pdf": null, "page_print": 1, "quote_policy": "short_quote_only",
+         "verify_status": "unchecked", "quote": "SQLite FTS5 ships a trigram tokenizer."}
+      ]
+    },
+    {
+      "name": "spread",
+      "aliases": ["双页扫描"],
+      "category": "pages",
+      "rule": "One PDF page holds two printed pages.",
+      "entries": [
+        {"chunk_id": "guide_00004", "page_pdf": null, "page_print": 3, "quote_policy": "short_quote_only",
+         "verify_status": "unchecked", "quote": "A two-page scan puts two printed pages on one PDF page; the engine calls this a spread."}
+      ]
+    }
+  ]
+}

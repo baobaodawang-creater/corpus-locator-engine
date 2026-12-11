@@ -1,0 +1,7 @@
+concept_id	词形	source_id	片段号	标记	备注
+trigram	trigram	guide	guide_00001	【書】	
+trigram	三元组	guide	guide_00002	【書】	
+spread	spread	guide	guide_00004	【書】	
+spread	双页扫描	guide	guide_00003	【書】	
+backup	backup	manual	manual_00003	【書】	
+backup	备份			【議】	editor 2026-12-01
