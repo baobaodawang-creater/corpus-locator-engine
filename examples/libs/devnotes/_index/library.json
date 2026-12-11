@@ -1,0 +1,49 @@
+{
+  "lib": "devnotes",
+  "description": "Example library 1: short bilingual technical notes written for this repository.",
+  "exclude": [],
+  "guide_source_names": ["Operations Manual"],
+  "sources": [
+    {
+      "source_id": "guide",
+      "title": "Local Full-Text Search Notes",
+      "path": "guide.md",
+      "format": "md",
+      "tier": "A",
+      "role": "source_text",
+      "quote_policy": "short_quote_only",
+      "must_verify_with": "guide.md",
+      "lang": "mixed",
+      "page_rule": {"type": "markers", "pattern": "〔p\\.(\\d+)〕"},
+      "known_errata": []
+    },
+    {
+      "source_id": "manual",
+      "title": "Operations Manual (PDF text export)",
+      "path": "manual_export.txt",
+      "format": "pdf_text_export",
+      "tier": "A",
+      "role": "source_text",
+      "quote_policy": "short_quote_only",
+      "must_verify_with": "manual_export.txt",
+      "lang": "en",
+      "page_rule": {"type": "offset", "print_eq_pdf_minus": 2, "first_numbered_pdf": 3},
+      "known_errata": [
+        {"page": 2, "note": "Step 3 says 'weekly'; the printed errata sheet corrects it to 'daily'."}
+      ]
+    },
+    {
+      "source_id": "guide_commentary",
+      "title": "Commentary on the search notes",
+      "path": "guide_commentary.md",
+      "format": "md",
+      "tier": "D",
+      "role": "commentary",
+      "quote_policy": "paraphrase_only",
+      "must_verify_with": "guide",
+      "lang": "mixed",
+      "page_rule": null,
+      "known_errata": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "libs": {
+    "devnotes": "libs/devnotes",
+    "classics": "libs/classics"
+  }
+}

@@ -1,0 +1,31 @@
+Operations Manual
+
+Version 1.0
+
+A sample text export used by the locatorlib examples.Contents
+
+1  Backup procedure
+2  Restore procedure
+3  Index rebuildOperations Manual
+
+1  Backup procedure
+
+Stop the writer process before copying the database file. Copy the file and its write-ahead log together, then start the writer again.
+
+Keep three generations of backups and delete the oldest one only after the newest copy has been checked.
+
+1Operations Manual
+
+2  Restore procedure
+
+Restore the newest checked copy into an empty directory first. Compare its checksum with the value recorded at backup time before replacing the live file.
+
+Step 3: rotate the backup set weekly.
+
+2Operations Manual
+
+3  Index rebuild
+
+Build the new index into a temporary file in the same directory, run an integrity check, and only then rename it over the old index. A reader never sees a half-written file.
+
+3

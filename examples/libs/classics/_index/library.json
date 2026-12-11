@@ -1,0 +1,33 @@
+{
+  "lib": "classics",
+  "description": "Example library 2: two short public-domain texts (see SOURCES.md). Isolated from devnotes.",
+  "exclude": ["SOURCES.md"],
+  "sources": [
+    {
+      "source_id": "peach",
+      "title": "The Peach Blossom Spring (Tao Yuanming, c. 421 CE)",
+      "path": "peach_blossom_spring.txt",
+      "format": "txt",
+      "tier": "A",
+      "role": "source_text",
+      "quote_policy": "free_public_domain",
+      "must_verify_with": "peach_blossom_spring.txt",
+      "lang": "zh-Hant",
+      "page_rule": null,
+      "known_errata": []
+    },
+    {
+      "source_id": "alice",
+      "title": "Alice's Adventures in Wonderland, ch. 1 excerpt (Lewis Carroll, 1865)",
+      "path": "alice_ch1.html",
+      "format": "html",
+      "tier": "A",
+      "role": "source_text",
+      "quote_policy": "free_public_domain",
+      "must_verify_with": "alice_ch1.html",
+      "lang": "en",
+      "page_rule": null,
+      "known_errata": []
+    }
+  ]
+}
